@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DonateHope - Make a Difference Today</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Razorpay Checkout Script -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>DonateHope</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#causes">Causes</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Donation Can Change Lives</h1>
+            <p>Join thousands who are making a difference in communities around the world</p>
+            <a href="#donate" class="btn-primary">Donate Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Our Mission</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>We are dedicated to transforming lives through sustainable giving. Since 2010, we've funded over 500 projects in education, healthcare, and environmental conservation.</p>
+                    <p>Our transparent approach ensures that 95% of every donation reaches the intended cause, with only 5% covering administrative costs.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h3>$2.5M+</h3>
+                        <p>Raised</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>15,000+</h3>
+                        <p>Lives Impacted</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>500+</h3>
+                        <p>Projects Funded</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="causes" class="causes">
+        <div class="container">
+            <h2>Our Causes</h2>
+            <div class="cause-grid">
+                <div class="cause-card">
+                    <img src="https://images.unsplash.com/photo-1526662092425-4b811c5f874b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Education">
+                    <div class="cause-content">
+                        <h3>Education</h3>
+                        <p>Support scholarships and educational programs for underprivileged children.</p>
+                        <a href="#donate" class="btn-secondary">Support Cause</a>
+                    </div>
+                </div>
+                <div class="cause-card">
+                    <img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Healthcare">
+                    <div class="cause-content">
+                        <h3>Healthcare</h3>
+                        <p>Fund medical treatments and health initiatives in underserved communities.</p>
+                        <a href="#donate" class="btn-secondary">Support Cause</a>
+                    </div>
+                </div>
+                <div class="cause-card">
+                    <img src="https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Environment">
+                    <div class="cause-content">
+                        <h3>Environment</h3>
+                        <p>Protect wildlife habitats and promote sustainable environmental practices.</p>
+                        <a href="#donate" class="btn-secondary">Support Cause</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="donation">
+        <div class="container">
+            <h2>Make a Donation</h2>
+            <div class="donation-form-container">
+                <form id="donationForm" class="donation-form">
+                    <div class="form-group">
+                        <label for="amount">Donation Amount ($)</label>
+                        <div class="amount-options">
+                            <button type="button" class="amount-btn" data-amount="25">$25</button>
+                            <button type="button" class="amount-btn" data-amount="50">$50</button>
+                            <button type="button" class="amount-btn" data-amount="100">$100</button>
+                            <button type="button" class="amount-btn" data-amount="250">$250</button>
+                        </div>
+                        <input type="number" id="amount" name="amount" placeholder="Or enter custom amount" min="1" step="any" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cause">Select Cause</label>
+                        <select id="cause" name="cause" required>
+                            <option value="">Choose a cause</option>
+                            <option value="education">Education</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="environment">Environment</option>
+                            <option value="general">General Fund</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><strong>Email:</strong> info@donatehope.org</p>
+                    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Address:</strong> 123 Charity Street, Hopeville, HV 12345</p>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 DonateHope. All rights reserved. | Making a difference, one donation at a time.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
